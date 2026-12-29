@@ -1,5 +1,5 @@
 {
-  "homepage": "https://angusleck.github.io/zeal/",
+  "homepage": "https://zeal.angusdutta.com/",
   "scripts": {
     "predeploy": "yarn vite build",
     "deploy": "gh-pages -d dist",
